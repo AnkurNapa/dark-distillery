@@ -1,0 +1,88 @@
+/* Design tokens.
+   Two rooms. Dark is the night shift, lit by the plant itself. Light is the day
+   office, where the same numbers get read on a desk next to a window.
+   Both are deliberate: the light theme is not the dark one with the values flipped,
+   it re-picks every accent for contrast on paper white. */
+:root {
+  /* ground */
+  --ink: #08090b;
+  --ink-1: #0e1013;
+  --ink-2: #14171b;
+  --ink-3: #1b1f24;
+  --line: #262c33;
+  --line-soft: #1c2126;
+
+  /* type */
+  --text: #e9e5db;
+  --text-dim: #98a1a9;
+  --text-faint: #656e76;
+
+  /* semantics. copper is the plant, cyan is the machine, amber is you */
+  --copper: #c9762f;
+  --copper-lit: #e79a52;
+  --auto: #4fa3c7;
+  --operator: #d98b3f;
+  --pass: #5aa878;
+  --warn: #d9a441;
+  --fail: #c8503a;
+  --spirit: #e0c98c;
+
+  /* severity */
+  --sev-critical: var(--fail);
+  --sev-act: var(--copper);
+  --sev-watch: var(--warn);
+  --sev-info: var(--auto);
+
+  /* type scale */
+  --f-display: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+  --f-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --text-xs: 10px;
+  --text-sm: 12px;
+  --text-base: 14px;
+  --text-lg: 18px;
+  --text-xl: clamp(22px, 2.4vw, 30px);
+  --text-num: clamp(24px, 2.6vw, 36px);
+
+  /* space */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 18px;
+  --space-5: 26px;
+
+  /* motion */
+  --dur-fast: 140ms;
+  --dur: 240ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --rail: 384px;
+}
+
+/* ── light ────────────────────────────────────────────────────────────── */
+:root[data-theme='light'] {
+  --ink: #f2eee5;
+  --ink-1: #faf8f3;
+  --ink-2: #ffffff;
+  --ink-3: #ece7dc;
+  --line: #d5cec0;
+  --line-soft: #e5dfd2;
+
+  --text: #191c20;
+  --text-dim: #515b64;
+  --text-faint: #78828c;
+
+  /* accents darkened so they still carry on paper white */
+  --copper: #a2521b;
+  --copper-lit: #8a4515;
+  --auto: #2b6a89;
+  --operator: #a35d16;
+  --pass: #37714c;
+  --warn: #8a5f0d;
+  --fail: #a3341f;
+  --spirit: #9a7526;
+
+  --sev-critical: var(--fail);
+  --sev-act: var(--copper);
+  --sev-watch: var(--warn);
+  --sev-info: var(--auto);
+}
